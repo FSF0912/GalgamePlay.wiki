@@ -1,0 +1,1 @@
+## 此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。
