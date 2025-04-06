@@ -1,4 +1,4 @@
-## 此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。
+`此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。`
 
 
 ### 水葬银货的伊斯特里亚
@@ -184,5 +184,5 @@ cg作画是个**实实在在的遗憾**。
 
 如果你问这部作品和纸魔我更推荐哪个，那我更推荐纸魔，这部作品相较纸魔似乎**透露着一点恶意**，正如我前文所说，好像是把悲剧强行加在各个主人公身上。。如果你刚玩完纸魔来玩这部作品，那不要抱有太大的期待。
 
-###### last update:250406
-###### Thanks for watching!
+`last update:250406`
+`Thanks for watching!`
