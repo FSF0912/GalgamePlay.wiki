@@ -14,7 +14,7 @@
 您可以通过readme中标记的链接直接跳转，也可以在下面选择：
 
 - UGUISU KAGURA:
-    - [水葬银货的伊斯特利亚-2504]()
+    - [水葬银货的伊斯特利亚-2504](https://github.com/FSF0912/GalgamePlay/wiki/UGUISU-KAGURA#%E6%B0%B4%E8%91%AC%E9%93%B6%E8%B4%A7%E7%9A%84%E4%BC%8A%E6%96%AF%E7%89%B9%E9%87%8C%E4%BA%9A)
 
 
 
