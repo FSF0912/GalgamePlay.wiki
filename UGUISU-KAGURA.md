@@ -1,9 +1,8 @@
-`此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。`
+此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。
 
 
 ### 水葬银货的伊斯特里亚
 >“若悲剧是命运的馈赠，至少我们曾以微光抗争。”
-
 
 
 ![IMG_20250406_170155](https://github.com/user-attachments/assets/310ff359-348a-477f-9384-6b88a16390bc)
