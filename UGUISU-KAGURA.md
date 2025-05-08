@@ -295,9 +295,10 @@ cg作画是个**实实在在的遗憾**。
 <div style="display: flex; align-items: center; gap: 15px;">
   <img src="https://github.com/user-attachments/assets/d6067575-2454-47a2-9f7d-842143cfb141" width="150" height="300">
   <div style="margin: auto 0;">
-    舞线winter-开学勿踢
+    **舞线winter-开学勿踢**
   </div>
 </div>
+
 境辽二&常盘木莲
 
   
