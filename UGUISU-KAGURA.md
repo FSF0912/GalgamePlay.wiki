@@ -1,6 +1,20 @@
 此page下为[UGUISU KAGURA(ウグイスカグラ)](https://kagura.rdy.jp/)社的作品评测。
 
 
+
+[水葬银货的伊斯特里亚](https://github.com/FSF0912/GalgamePlay/wiki/UGUISU-KAGURA#%E6%B0%B4%E8%91%AC%E9%93%B6%E8%B4%A7%E7%9A%84%E4%BC%8A%E6%96%AF%E7%89%B9%E9%87%8C%E4%BA%9A)
+
+
+[印刻天际的Parallelogram](https://github.com/FSF0912/GalgamePlay/wiki/UGUISU-KAGURA#%E5%8D%B0%E5%88%BB%E5%A4%A9%E9%99%85%E7%9A%84parallelogram)
+
+
+
+---
+---
+---
+---
+---
+
 ### 水葬银货的伊斯特里亚
 >“若悲剧是命运的馈赠，至少我们曾以微光抗争。”
 
